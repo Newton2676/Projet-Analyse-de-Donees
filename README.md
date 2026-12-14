@@ -43,14 +43,14 @@ are written to `MaPredictionFinale.csv`.
 |------|------|
 | `PROJET.ipynb` | Exploration & first pipeline (EDA, first models) |
 | `PROJET_FINAL.ipynb` | Final end-to-end pipeline |
-| `inspi.ipynb`, `test.ipynb`, `test_chat.ipynb` | Scratch experiments & inspiration |
-| `test_model_lienaire.py` | Linear model |
-| `test_model_forest.py` | Random forest |
-| `test_model_gradient.py` | Gradient boosting |
-| `test_xgboost.py` | XGBoost |
+| `test.ipynb`, `inspi.ipynb`, `experiments/test_chat.ipynb` | Scratch experiments & inspiration |
+| `experiments/test_model_lienaire.py` | Linear model |
+| `experiments/test_model_forest.py` | Random forest |
+| `experiments/test_model_gradient.py` | Gradient boosting |
+| `experiments/test_xgboost.py` | XGBoost |
 | `MaPredictionFinale.csv` | Final predictions (deliverable) |
 | `prediction_example.csv` | Submission template |
-| `Explication.txt` | Original project statement (French) |
+| `experiments/Explication.txt` | Original project statement (French) |
 
 ## How to run
 
@@ -59,6 +59,6 @@ The datasets are not committed: place `airbnb_train.csv` and
 
 ```bash
 pip install -r requirements.txt
-python test_xgboost.py        # or any other test_model_*.py
+python experiments/test_xgboost.py        # or any other experiments/test_model_*.py
 # or open PROJET_FINAL.ipynb in Jupyter and run it end to end
 ```
